@@ -87,6 +87,12 @@ python main.py --no-llm
 python main.py --jd data/job_description.txt --resumes data/resumes
 ```
 
+### 5. Run tests (optional but recommended)
+
+```bash
+pytest -q
+```
+
 ---
 
 ## Sample data included
@@ -137,7 +143,8 @@ Details + limitations: see [`SCORING.md`](SCORING.md).
 │   └── agent.py            # Orchestration + JSON/CSV export
 ├── data/
 │   ├── job_description.txt
-│   └── resumes/            # 12 sample resumes
+│   └── resumes/            # 13 sample resumes
+├── tests/                  # pytest suite (parser, scorer, e2e)
 ├── output/                 # Generated on each run
 ├── samples/                # Checked-in demo outputs
 ├── requirements.txt
