@@ -1,0 +1,21 @@
+Vikram Joshi
+vikram.joshi@email.com | Jaipur
+
+Career Summary
+Manual QA tester with 5 years experience. Interested in AI because it is trending.
+No coding projects beyond Selenium scripts maintained by others.
+
+Skills
+Manual Testing, Selenium (basic), Jira, TestRail, Excel, SQL (basic), Communication, Agile
+
+Experience
+QA Analyst — RetailSoft (2019–Present) — 5 years experience
+- Wrote test cases for e-commerce checkout flows
+- Logged defects and verified fixes
+- Participated in sprint ceremonies
+
+Education
+BCA — Rajasthan University (2018)
+
+Certifications
+ISTQB Foundation

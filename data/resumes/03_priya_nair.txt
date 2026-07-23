@@ -1,0 +1,25 @@
+Priya Nair
+priya.nair@email.com | Kochi | github.com/priyanair
+
+Summary
+Data scientist with 2 years experience in classical ML and recent LLM prototyping.
+Strong in Python, scikit-learn, pandas, and experiment tracking. Built one RAG demo for internal FAQs.
+
+Skills
+Python, Machine Learning, scikit-learn, Pandas, NumPy, NLP, PyTorch (basic), TensorFlow (basic),
+SQL, PostgreSQL, Tableau, Excel, Git, Jupyter, Prompt Engineering, OpenAI API, RAG
+
+Experience
+Data Analyst → Junior Data Scientist — HealthPulse Analytics (2023–Present) — 2 years experience
+- Trained classification models for patient risk scoring (AUC 0.86)
+- Created TF-IDF + logistic regression baseline for ticket categorization
+- Prototyped FAQ chatbot with OpenAI embeddings and Chroma vector store
+- Automated weekly KPI reports with pandas and Excel exports
+
+Education
+M.Sc Data Science — Cochin University (2023)
+B.Sc Mathematics — Kerala University (2021)
+
+Projects
+- CSV Q&A notebook that generates pandas queries for business questions
+- Resume keyword matcher using cosine similarity

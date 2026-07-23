@@ -1,0 +1,27 @@
+Meera Iyer
+meera.iyer@email.com | Chennai | meera-ai.dev
+
+Summary
+AI research associate aspirant with internship experience building agents and evaluation harnesses.
+1 year experience across internships. Focus: agent loops, tool calling, and honest failure reporting.
+
+Skills
+Python, LLM, LangChain, OpenAI, Anthropic, Groq, RAG, NLP, scikit-learn, FastAPI, Streamlit,
+PDF/DOCX parsing, JSON, CSV, Git, Linux, SQLite, Prompt Engineering, Evaluation, CI/CD
+
+Experience
+AI Engineering Intern — OrbitMind (2025) — 6 months
+- Built support-ticket triage agent (category, urgency, routing, confidence)
+- Added human-review flag when model confidence < threshold
+- Documented decision boundaries and failure cases in README
+
+Research Intern — University NLP Lab (2024) — 6 months
+- Compared BM25 vs embedding retrieval for citation-grounded QA
+- Wrote pytest suites for parsing and scoring modules
+
+Education
+B.Tech AI & Data Science — Anna University (2025)
+
+Projects
+- Lead qualification agent with Hot/Warm/Cold tiers
+- Offline TF-IDF resume screener used as baseline vs embedding model

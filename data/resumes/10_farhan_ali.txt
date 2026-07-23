@@ -1,0 +1,23 @@
+Farhan Ali
+farhan.ali@email.com | Lucknow
+
+Summary
+Data engineer with 3 years experience building ETL pipelines. Some exposure to ML feature stores.
+Limited LLM work; interested in applying data skills to AI products.
+
+Skills
+Python, SQL, Spark, Hadoop, Airflow, Kafka, ETL, AWS, Docker, PostgreSQL, Pandas,
+Data Engineering, Git, Linux, Excel, basic Machine Learning
+
+Experience
+Data Engineer — LogiTrack (2021–Present) — 3 years experience
+- Built Airflow DAGs for daily warehouse syncs
+- Optimized Spark jobs reducing runtime by 40%
+- Created feature tables consumed by fraud models (not personally trained)
+
+Education
+B.Tech Electronics — AKTU (2020)
+
+Projects
+- Real-time clickstream pipeline with Kafka
+- Data quality dashboard

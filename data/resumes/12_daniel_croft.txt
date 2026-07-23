@@ -1,0 +1,24 @@
+Daniel Croft
+daniel.croft@email.com | Remote (UK)
+
+Summary
+Senior ML engineer, 8 years experience in deep learning research and production CV models.
+Overqualified for junior associate role; minimal product-agent / LLM app experience.
+
+Skills
+Python, PyTorch, TensorFlow, Deep Learning, Computer Vision, CUDA, MLOps, Kubernetes,
+Docker, AWS, GCP, Experiment tracking, C++, Research publications, Git
+
+Experience
+Staff ML Engineer — Visionary Labs (2018–Present) — 8 years experience
+- Led detection model development for industrial inspection
+- Published 4 papers; supervised PhD interns
+- Built training infrastructure on GCP GPUs
+
+Education
+Ph.D. Machine Learning — UCL (2017)
+M.Sc Artificial Intelligence — Edinburgh (2013)
+
+Projects
+- Custom CNN architectures for defect detection
+- Distributed training toolkit

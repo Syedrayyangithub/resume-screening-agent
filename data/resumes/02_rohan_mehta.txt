@@ -1,0 +1,23 @@
+Rohan Mehta
+rohan.mehta@email.com | Pune
+
+Profile
+Backend developer with 3 years of experience in Java and Spring Boot. Interested in moving toward AI roles.
+Built REST APIs, microservices, and PostgreSQL data models. Limited exposure to LLMs beyond ChatGPT usage.
+
+Skills
+Java, Spring Boot, REST, PostgreSQL, MySQL, Docker, Kubernetes, Git, Linux, Jira, Agile, Scrum,
+HTML, CSS, JavaScript (basic), AWS (EC2, S3)
+
+Experience
+Software Engineer — FinEdge Systems (2022–Present) — 3 years experience
+- Designed payment service APIs handling 2M+ monthly transactions
+- Migrated monolith modules to Spring Boot microservices
+- Mentored 2 junior developers on code reviews and CI/CD pipelines
+
+Education
+B.E. Information Technology — Pune University (2021)
+
+Projects
+- Inventory microservice with Kafka event streaming
+- Internal admin dashboard (React + Spring)

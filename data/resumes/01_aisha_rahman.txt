@@ -1,0 +1,28 @@
+Aisha Rahman
+aisha.rahman@email.com | Bengaluru | linkedin.com/in/aisharahman
+
+Summary
+Junior AI engineer with 1.5 years of experience building LLM apps, RAG demos, and NLP utilities in Python.
+Comfortable with prompt engineering, evaluation, and turning messy documents into structured JSON.
+
+Skills
+Python, NLP, TF-IDF, scikit-learn, NumPy, Pandas, OpenAI API, Groq, LangChain, RAG, FastAPI,
+PDF parsing, JSON, Git, Docker, SQLite, Prompt Engineering, Machine Learning
+
+Experience
+AI Intern → Junior Associate — NovaLabs (2024–Present) — 1.5 years experience
+- Built a document Q&A agent using RAG over policy PDFs with citation highlights
+- Implemented TF-IDF and embedding similarity for resume/job matching prototypes
+- Wrote evaluation scripts comparing heuristic vs LLM extraction quality
+- Shipped CLI tools that reviewers could run from a README in under 10 minutes
+
+Projects
+- Research Agent with Citations: retrieves passages, synthesizes answers, refuses when unsupported
+- Meeting Notes Agent: transcript → summary + dated action items (JSON)
+
+Education
+B.Tech Computer Science — NIT Calicut (2023)
+Coursework: NLP, ML, Information Retrieval
+
+Extra
+Strong written communication. Prefers simple reproducible systems over over-engineered stacks.

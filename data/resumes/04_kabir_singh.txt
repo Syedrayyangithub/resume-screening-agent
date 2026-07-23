@@ -1,0 +1,22 @@
+Kabir Singh
+kabir.singh@email.com | Delhi NCR
+
+Objective
+Looking for any software job. Fresher. Knows C++ and basic coding from college labs.
+
+Skills
+C++, C, Data Structures, Algorithms, HTML, CSS, MS Office, Communication
+
+Experience
+No professional experience (fresher). Campus placements pending.
+
+Education
+B.Tech Computer Science — Amity University (2025 expected)
+
+Projects
+- Library management system in C++
+- Personal portfolio website (HTML/CSS)
+
+Achievements
+- Hackathon participant (college level)
+- 7.8 CGPA

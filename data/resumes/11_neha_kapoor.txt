@@ -1,0 +1,25 @@
+Neha Kapoor
+neha.kapoor@email.com | Gurgaon | nehakapoor.ai
+
+Summary
+Applied AI generalist, 1 year experience at a startup building customer-facing LLM features.
+Comfortable with agent design patterns, tool use, and reproducibility for demos.
+
+Skills
+Python, FastAPI, Streamlit, OpenAI, Groq, LangChain, RAG, NLP, TF-IDF, scikit-learn,
+Pandas, NumPy, PDF parsing, DOCX, JSON, Git, Docker, SQLite, Prompt Engineering,
+Product thinking, Evaluation
+
+Experience
+AI Product Engineer — HelpdeskAI (2024–Present) — 1 year experience
+- Shipped ticket triage agent that routes to L1/L2 teams with confidence scores
+- Added retrieval over help-center articles to reduce hallucinations
+- Created offline eval set of 120 tickets; tracked precision/recall by category
+- Wrote internal playbooks for prompt changes and rollback
+
+Education
+B.E. Computer Engineering — DTU (2024)
+
+Projects
+- Interview agent that scores answers and produces strengths/gaps summary
+- Voice reception prototype (Whisper transcription → SQLite call records)

@@ -1,0 +1,27 @@
+Ananya Desai
+ananya.desai@email.com | Mumbai | github.com/ananyadesai
+
+Summary
+Fresher (0 years full-time) with strong AI project portfolio from college and open source.
+Built multiple agents: course recommender, social media planner, and CSV Q&A tool.
+
+Skills
+Python, NLP, scikit-learn, Pandas, NumPy, OpenAI API, Groq, Ollama, RAG, LangChain,
+Prompt Engineering, Streamlit, Git, JSON, CSV, SQLite, Machine Learning, LLM agents
+
+Experience
+No full-time role yet. Open-source contributor and campus ML club lead.
+
+Education
+B.Tech Computer Science — VJTI Mumbai (2026 expected)
+Relevant coursework: Machine Learning, NLP, Information Retrieval, Databases
+
+Projects
+- Course Recommendation Agent with prerequisite graph and learning-path rationale
+- CSV/Data Q&A Agent that executes generated pandas code (with sandbox)
+- Document extractor for receipts → validated JSON
+- Published READMEs with sample inputs/outputs and tradeoff notes
+
+Achievements
+- Smart India Hackathon finalist (AI track)
+- 9.1 CGPA

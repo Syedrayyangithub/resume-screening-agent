@@ -1,0 +1,22 @@
+Arjun Patel
+arjun.patel@email.com | Ahmedabad
+
+Summary
+Full-stack developer, 4 years experience. Strong React/Node.js. Exploring AI features for SaaS products.
+
+Skills
+JavaScript, TypeScript, React, Node.js, Express, MongoDB, GraphQL, REST, Docker, AWS, Git,
+HTML, CSS, Agile, Jira, basic Python, OpenAI API (chat completions only)
+
+Experience
+Senior Frontend Engineer — CloudCart (2021–Present) — 4 years experience
+- Led checkout redesign increasing conversion by 11%
+- Integrated OpenAI for product description generation
+- Built admin analytics dashboards with React and GraphQL
+
+Education
+B.Sc Computer Science — Gujarat University (2020)
+
+Projects
+- SaaS onboarding wizard
+- Chat widget that drafts customer replies (prompt-only, no tools)

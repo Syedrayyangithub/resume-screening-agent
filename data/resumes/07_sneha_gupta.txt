@@ -1,0 +1,25 @@
+Sneha Gupta
+sneha.gupta@email.com | Hyderabad | linkedin.com/in/snehagupta-ml
+
+Summary
+NLP-focused engineer with 2.5 years experience. Deep experience with text classification,
+similarity methods, and document intelligence pipelines. Growing LLM agent experience.
+
+Skills
+Python, NLP, TF-IDF, embeddings, cosine similarity, scikit-learn, spaCy, Hugging Face,
+PyTorch, Machine Learning, Deep Learning, Pandas, NumPy, FastAPI, Docker, Git, Linux,
+PDF parsing, OCR (basic), SQL, Prompt Engineering, LangChain, RAG, LLM
+
+Experience
+NLP Engineer — DocuForge (2022–Present) — 2.5 years experience
+- Built invoice field extraction pipeline with validation (line items sum checks)
+- Implemented hybrid BM25 + embedding retrieval for contract search
+- Fine-tuned sentence transformers for domain similarity
+- Mentored interns on evaluation datasets and error analysis
+
+Education
+M.Tech Computer Science (AI) — IIIT Hyderabad (2022)
+
+Projects
+- Research agent that refuses unsupported claims and cites sources
+- Resume screening baseline using TF-IDF + skill graph overlap

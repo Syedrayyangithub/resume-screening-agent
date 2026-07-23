@@ -1,0 +1,42 @@
+Job Title: Junior AI Research Associate
+Company: Rooman Technologies Pvt. Ltd.
+Location: Hybrid / India
+Experience: 0–2 years (freshers with strong projects welcome)
+
+About the Role
+We are hiring a Junior AI Research Associate to design, build, and evaluate practical AI agents.
+You will work on LLM applications, retrieval-augmented generation (RAG), prompt engineering,
+evaluation, and lightweight ML utilities that support research prototypes.
+
+Responsibilities
+- Build end-to-end AI agents that take user input, call tools/APIs, and return useful outputs
+- Prototype NLP pipelines (text extraction, similarity scoring, classification, summarization)
+- Experiment with LLM APIs (OpenAI, Anthropic, Groq, or local models via Ollama)
+- Clean and structure unstructured data from PDFs, DOCX, CSVs, and transcripts
+- Write clear READMEs, document tradeoffs, and present reproducible demos
+- Collaborate with mentors on evaluation metrics and failure analysis
+
+Required Skills
+- Python programming (intermediate)
+- Understanding of NLP fundamentals (tokenization, TF-IDF / embeddings, similarity)
+- Hands-on experience with at least one LLM API
+- Ability to parse documents (PDF/DOCX/TXT) and work with JSON/CSV
+- Git, basic Linux/CLI comfort
+- Clear written communication and structured problem-solving
+
+Preferred Skills
+- scikit-learn, pandas, NumPy
+- LangChain / LlamaIndex or custom agent loops
+- RAG (chunking, retrieval, citations)
+- FastAPI or Streamlit for demos
+- SQL / SQLite
+- Basic MLOps awareness (logging, evaluation sets, prompt versioning)
+
+Education
+Bachelor's or Master's in Computer Science, AI/ML, Data Science, or related field.
+Strong project portfolio can substitute for formal ML coursework.
+
+What Good Looks Like
+- Ships a working agent in a short timebox
+- Explains scoring/retrieval method honestly
+- Prefers simple, correct systems over fragile complexity
